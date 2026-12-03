@@ -9,24 +9,24 @@
     <title>DYDIN LOX</title>
 </head>
 <body>
-    <header>
+    <header class="site-header">
         <div class="header-inner">
-            <a href="index.html">
+            <a href="index.html" class = "logo" aria-label="На главную страницу">
                 <img id="logo-img" src="logo/logo.svg" alt="Логотип">
             </a>
-            <nav>
-                <ul>
+            <nav class="main-nav" aria-label="Главное меню">
+                <ul class="nav-list">
                     <li><a href="index.html">Главная</a></li>
                     <li><a href="catalog.html">Каталог</a></li>
                     <li><a href="aboutUs.html">О нас</a></li>
                     <li><a href="contacts.html">ДУДИН ЛОХ КОРПАРЕЙШН</a></li>
                 </ul>
             </nav>
-            <div class="accountAndKorzina">
-                <a href="korzina.html">
+            <div class="header-actions">
+                <a href="korzina.html" class = "icon-link" aria-label="Корзина">
                     <img id="korzina-img" src="images/korzina.svg" alt="Корзина">
                 </a>
-                <a href="account.html">
+                <a href="account.html" class = "icon-link" aria-label="Личный кабинет">
                     <img id="contacts-img" src="images/account.svg" alt="Личный кабинет">
                 </a>
             </div>
@@ -95,5 +95,48 @@
             </form>
             <p id="message" aria-live="polite"></p>
         </section>
+        </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-col footer-about">
+                <img src="logo/logo.svg" alt="Логотип магазина">
+            </div>
+
+            <nav class="footer-col" aria-label="Меню в подвале"></nav>
+                <h2>Меню</h2>
+                <ul class="footer-nav">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="aboutUs.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+
+        <div class="footer-col">
+            <h2>Контакты</h2>
+            <ul class="footer-contacts">
+                <li><a href="tel:+78000000000"></a></li>
+                <li><a href="mailto:flowershop@example.ru"></a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h2>Мы в соцсетях</h2>
+            <div class="social-links">
+                <a href="https://vk.ru" target="_blank">
+                    <img src="icons/vk.png" alt="Мы во Вконтакте">
+                </a>
+                <a href="https://t.me" target="_blank" rel="noopener" aria-label="Наш Телеграм">
+                    <img src="icons/telegram.png" alt="Наш Телеграм">
+                </a>
+                <a href="https://www.youtube.com" target="_blank" rel="noopener " aria-label="Наш Youtube-канал">
+                    <img src="icons/youtube.png" alt="Наш Youtube-канал">
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span id="current-year">2026</span> Баскетбольные мячики для глупых Антонов</p>
+        </div>    
+    </footer>
 </body>
 </html>
