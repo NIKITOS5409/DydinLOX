@@ -51,7 +51,10 @@ $(function () {
     const prevButton = document.querySelector('.prev');
     const nextButton = document.querySelector('.next');
 
+    const slider = document.querySelector('.slider');
+
     let currentIndex = 0;
+    let autoPlayInterval
 
     function goToSlide(index) {
         if(index < 0) {
@@ -59,10 +62,11 @@ $(function () {
         } else if (index >= slideCount) {
             index = 0;
         }
-    }
+    
 
         currentIndex = index;
-        slides.style.transform = `translateX($(-index * 100)%)`;
+        slides.style.transform = `translateX(${-index * 100}%)`;
+    }
 
         prevButton.addEventListener('click', () => {
             goToSlide(currentIndex - 1);
@@ -71,6 +75,22 @@ $(function () {
         nextButton.addEventListener('click', () => {
             goToSlide(currentIndex + 1);
         });
+
+        function startAutoPlay() {
+            autoPlayInterval = setInterval(() => {
+                goToSlide(currentIndex + 1);
+            }, 3000);
+        }
+
+        function stopAutoPlay() {
+            clearInterval(autoPlayInterval)
+        }
+
+        startAutoPlay();
+
+        slider.addEventListener('mouseenter', stopAutoPlay);
+
+        slider.addEventListener('mouseleave', startAutoPlay);
 
         goToSlide(0);
     
