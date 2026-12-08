@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Модальное окно c формой авторизации</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="scripts/jquery-4.0.0.min.js"></script>
+    <script src="scripts/script.js" defer></script>
+</head>
+<body>
+    <button type="button" class="open-button" id="open-modal">Войти в аккаунт</button>
+    <div class="overlay" id="overlay">    
+        <div class="form-popup" id="myForm">      
+            <form action="" class="form-container" id="modal-form">       
+                <button type="button" class="close-button" id="close-modal" aria-label="Закрыть окно">&times;</button>
+                <h1>Вход в аккаунт</h1>
+                <label for="email"><b>Электронная почта</b></label>
+                <input type="text" placeholder="Введите электронную почту" name="email" required>
+                <label for="psw"><b>Пароль</b></label>
+                <input type="password" placeholder="Введите пароль" name="psw" required>
+                <button type="submit" class="btn">Войти</button>
+            </form>
+        </div>
+    </div>  
+</body>
+</html>
+

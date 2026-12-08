@@ -1,5 +1,34 @@
 $(function () {
 
+    const $overlay     = $('#overlay');
+    const $openButton  = $('#open-modal');        
+    const $closeButton = $('#close-modal');
+    const $form        = $('#modal-form');
+
+    $openButton.on('click', function () {
+        $overlay.addClass('active');
+    });
+
+    $closeButton.on('click', function () {
+        closeForm();
+    });
+
+    $overlay.on('click', closeForm);
+
+    $form.on('click', function (event) {
+        event.stopPropagation();
+    });
+
+    $(document).on('keydown', function (event) {
+        if (event.key === 'Escape') {
+            closeForm();
+        }
+    });
+
+    function closeForm() {
+        $overlay.removeClass('active');
+    }
+
     function ViewActiveMenu() {
 
         let currentPage = window.location.pathname.split('/').pop();
@@ -63,6 +92,7 @@ $(function () {
             index = 0;
         }
     
+    
 
         currentIndex = index;
         slides.style.transform = `translateX(${-index * 100}%)`;
@@ -93,8 +123,6 @@ $(function () {
         slider.addEventListener('mouseleave', startAutoPlay);
 
         goToSlide(0);
-    
 
     
-    
-})
+});
